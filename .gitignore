@@ -1,0 +1,6 @@
+/bin/
+/agyplug
+*.out
+*.test
+.DS_Store
+.agents/
